@@ -1,0 +1,97 @@
+- generic [ref=f25e2]:
+  - generic [ref=f25e142]:
+    - complementary [ref=f25e143]:
+      - generic [ref=f25e144]:
+        - link "BookFlow" [ref=f25e145] [cursor=pointer]:
+          - /url: /dashboard/today
+        - navigation [ref=f25e150]:
+          - link "Today" [ref=f25e151] [cursor=pointer]:
+            - /url: /dashboard/today
+          - link "Calendar" [ref=f25e157] [cursor=pointer]:
+            - /url: /dashboard/calendar
+          - link "Appointments" [ref=f25e160] [cursor=pointer]:
+            - /url: /dashboard/appointments
+          - link "Customers" [ref=f25e166] [cursor=pointer]:
+            - /url: /dashboard/customers
+          - link "Services" [ref=f25e172] [cursor=pointer]:
+            - /url: /dashboard/services
+          - link "Availability" [ref=f25e179] [cursor=pointer]:
+            - /url: /dashboard/availability
+          - link "Analytics" [ref=f25e183] [cursor=pointer]:
+            - /url: /dashboard/analytics
+          - link "Settings" [ref=f25e186] [cursor=pointer]:
+            - /url: /dashboard/settings
+        - paragraph [ref=f25e191]: Appointments, made personal
+    - generic [ref=f25e192]:
+      - banner [ref=f25e193]:
+        - heading "Lumière Barbers" [level=1] [ref=f25e194]
+        - button "MR Maya Reyes demo@lumiere.test" [ref=f25e195]:
+          - generic [ref=f25e196]: MR
+          - generic [ref=f25e198]:
+            - generic [ref=f25e199]: Maya Reyes
+            - generic [ref=f25e200]: demo@lumiere.test
+      - main [ref=f25e201]:
+        - generic [ref=f25e202]:
+          - generic [ref=f25e203]:
+            - generic [ref=f25e204]:
+              - paragraph [ref=f25e205]: Today's ledger
+              - heading "Sunday, August 9" [level=1] [ref=f25e206]
+            - link "View appointments" [ref=f25e207] [cursor=pointer]:
+              - /url: /dashboard/appointments
+          - generic [ref=f25e208]:
+            - generic [ref=f25e211]:
+              - paragraph [ref=f25e212]: Appointments today
+              - paragraph [ref=f25e213]: "2"
+              - paragraph [ref=f25e214]: 0 completed
+            - generic [ref=f25e222]:
+              - paragraph [ref=f25e223]: Revenue today
+              - paragraph [ref=f25e224]: $0
+              - paragraph [ref=f25e225]: Paid so far
+            - generic [ref=f25e232]:
+              - paragraph [ref=f25e233]: Revenue this week
+              - paragraph [ref=f25e234]: $70
+              - paragraph [ref=f25e235]: Last 7 days
+            - generic [ref=f25e242]:
+              - paragraph [ref=f25e243]: Customers
+              - paragraph [ref=f25e244]: "4"
+              - paragraph [ref=f25e245]: 4 upcoming
+          - generic [ref=f25e251]:
+            - generic [ref=f25e252]:
+              - generic [ref=f25e253]: Up next
+              - link "Calendar" [ref=f25e258] [cursor=pointer]:
+                - /url: /dashboard/calendar
+            - generic [ref=f25e260]:
+              - link "5:01 PM Jordan Ellis Signature Cut CONFIRMED" [ref=f25e261] [cursor=pointer]:
+                - /url: /dashboard/appointments?appointment=apt_today_1
+                - generic [ref=f25e262]:
+                  - generic [ref=f25e263]: 5:01 PM
+                  - generic [ref=f25e264]:
+                    - paragraph [ref=f25e265]: Jordan Ellis
+                    - paragraph [ref=f25e266]: Signature Cut
+                - generic [ref=f25e267]: CONFIRMED
+              - link "7:01 PM Marcus Webb Beard Sculpt CONFIRMED" [ref=f25e268] [cursor=pointer]:
+                - /url: /dashboard/appointments?appointment=apt_today_2
+                - generic [ref=f25e269]:
+                  - generic [ref=f25e270]: 7:01 PM
+                  - generic [ref=f25e271]:
+                    - paragraph [ref=f25e272]: Marcus Webb
+                    - paragraph [ref=f25e273]: Beard Sculpt
+                - generic [ref=f25e274]: CONFIRMED
+              - link "1:00 PM Priya Nair Cut + Beard Combo CONFIRMED" [ref=f25e275] [cursor=pointer]:
+                - /url: /dashboard/appointments?appointment=apt_tomorrow
+                - generic [ref=f25e276]:
+                  - generic [ref=f25e277]: 1:00 PM
+                  - generic [ref=f25e278]:
+                    - paragraph [ref=f25e279]: Priya Nair
+                    - paragraph [ref=f25e280]: Cut + Beard Combo
+                - generic [ref=f25e281]: CONFIRMED
+              - link "9:00 AM Jane Doe Signature Cut CONFIRMED" [ref=f25e282] [cursor=pointer]:
+                - /url: /dashboard/appointments?appointment=apt_7648dd3780f8
+                - generic [ref=f25e283]:
+                  - generic [ref=f25e284]: 9:00 AM
+                  - generic [ref=f25e285]:
+                    - paragraph [ref=f25e286]: Jane Doe
+                    - paragraph [ref=f25e287]: Signature Cut
+                - generic [ref=f25e288]: CONFIRMED
+  - region "Notifications alt+T"
+  - button "Open Tanstack query devtools" [ref=f25e93] [cursor=pointer]

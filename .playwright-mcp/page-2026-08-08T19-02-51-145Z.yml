@@ -1,0 +1,130 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e6]:
+        - generic [ref=e7]:
+          - paragraph [ref=e8]: Book an appointment
+          - heading "Lumière Barbers" [level=1] [ref=e9]
+          - paragraph [ref=e10]: A sharp cut, on your time.
+        - link "Owner? Sign in" [ref=e11] [cursor=pointer]:
+          - /url: /login
+    - main [ref=e14]:
+      - list [ref=e15]:
+        - listitem [ref=e16]:
+          - generic [ref=e17]: Service
+        - listitem [ref=e19]:
+          - generic [ref=e20]: /
+          - generic [ref=e21]: Time
+        - listitem [ref=e23]:
+          - generic [ref=e24]: /
+          - generic [ref=e25]:
+            - generic [ref=e26]: "3"
+            - text: Details
+      - region [ref=e27]:
+        - heading "Choose a service" [level=2] [ref=e28]
+        - button "Signature Cut Consultation, wash, and a precision cut. $40 45 min" [pressed] [ref=e29]:
+          - generic [ref=e30]:
+            - generic [ref=e31]:
+              - paragraph [ref=e32]: Signature Cut
+              - paragraph [ref=e33]: Consultation, wash, and a precision cut.
+            - generic [ref=e34]:
+              - generic [ref=e35]: $40
+              - generic [ref=e36]: 45 min
+        - button "Skin Fade Clean fade with neck shave and hot towel finish. $30 30 min" [ref=e40]:
+          - generic [ref=e41]:
+            - generic [ref=e42]:
+              - paragraph [ref=e43]: Skin Fade
+              - paragraph [ref=e44]: Clean fade with neck shave and hot towel finish.
+            - generic [ref=e45]:
+              - generic [ref=e46]: $30
+              - generic [ref=e47]: 30 min
+        - button "Beard Sculpt Lineup, trim, and conditioning oil. $25 30 min" [ref=e51]:
+          - generic [ref=e52]:
+            - generic [ref=e53]:
+              - paragraph [ref=e54]: Beard Sculpt
+              - paragraph [ref=e55]: Lineup, trim, and conditioning oil.
+            - generic [ref=e56]:
+              - generic [ref=e57]: $25
+              - generic [ref=e58]: 30 min
+        - button "Cut + Beard Combo Signature cut plus a full beard sculpt. $60 75 min" [ref=e62]:
+          - generic [ref=e63]:
+            - generic [ref=e64]:
+              - paragraph [ref=e65]: Cut + Beard Combo
+              - paragraph [ref=e66]: Signature cut plus a full beard sculpt.
+            - generic [ref=e67]:
+              - generic [ref=e68]: $60
+              - generic [ref=e69]: 75 min
+      - region [ref=e175]:
+        - generic [ref=e176]:
+          - heading "Pick a time" [level=2] [ref=e177]
+          - generic [ref=e178]:
+            - button "Earlier week" [disabled]
+            - button "Next week" [ref=e179]
+        - generic [ref=e180]:
+          - button "Today 8" [ref=e181]:
+            - generic [ref=e182]: Today
+            - generic [ref=e183]: "8"
+          - button "Sun 9" [ref=e184]:
+            - generic [ref=e185]: Sun
+            - generic [ref=e186]: "9"
+          - button "Mon 10" [active] [pressed] [ref=e187]:
+            - generic [ref=e188]: Mon
+            - generic [ref=e189]: "10"
+          - button "Tue 11" [ref=e190]:
+            - generic [ref=e191]: Tue
+            - generic [ref=e192]: "11"
+          - button "Wed 12" [ref=e193]:
+            - generic [ref=e194]: Wed
+            - generic [ref=e195]: "12"
+          - button "Thu 13" [ref=e196]:
+            - generic [ref=e197]: Thu
+            - generic [ref=e198]: "13"
+          - button "Fri 14" [ref=e199]:
+            - generic [ref=e200]: Fri
+            - generic [ref=e201]: "14"
+        - generic [ref=e232]:
+          - button "9:00 AM" [pressed] [ref=e233]
+          - button "9:30 AM" [ref=e234]
+          - button "10:00 AM" [ref=e235]
+          - button "10:30 AM" [ref=e236]
+          - button "11:00 AM" [ref=e237]
+          - button "11:30 AM" [ref=e238]
+          - button "12:00 PM" [ref=e239]
+          - button "12:30 PM" [ref=e240]
+          - button "1:00 PM" [ref=e241]
+          - button "1:30 PM" [ref=e242]
+          - button "2:00 PM" [ref=e243]
+          - button "2:30 PM" [ref=e244]
+          - button "3:00 PM" [ref=e245]
+          - button "3:30 PM" [ref=e246]
+          - button "4:00 PM" [ref=e247]
+          - button "4:30 PM" [ref=e248]
+          - button "5:00 PM" [ref=e249]
+      - region [ref=e204]:
+        - heading "Your details" [level=2] [ref=e205]
+        - generic [ref=e206]:
+          - generic [ref=e207]:
+            - generic [ref=e208]: Full name
+            - textbox "Full name" [ref=e209]:
+              - /placeholder: Ada Nwosu
+          - generic [ref=e210]:
+            - generic [ref=e211]:
+              - generic [ref=e212]: Email
+              - textbox "Email" [ref=e213]:
+                - /placeholder: you@example.com
+            - generic [ref=e214]:
+              - generic [ref=e215]: Phone
+              - textbox "Phone" [ref=e216]:
+                - /placeholder: (555) 010-2030
+          - generic [ref=e217]:
+            - generic [ref=e218]: Notes (optional)
+            - textbox "Notes (optional)" [ref=e219]:
+              - /placeholder: Anything we should know?
+    - generic [ref=e221]:
+      - generic [ref=e227]:
+        - paragraph [ref=e228]: Signature Cut
+        - paragraph [ref=e229]: Monday, August 10 at 9:00 AM
+      - button "Book · $40" [ref=e250]
+    - generic [ref=e73]: Powered by BookFlow
+  - region "Notifications alt+T"
+  - button "Open Tanstack query devtools" [ref=e124] [cursor=pointer]

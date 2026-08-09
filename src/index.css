@@ -1,0 +1,143 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+/* Fonts — self-hosted via Fontsource (works offline, no network dependency) */
+@import '@fontsource-variable/manrope';
+@import '@fontsource-variable/bricolage-grotesque';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+@import '@fontsource/ibm-plex-mono/600.css';
+
+/*
+  BookFlow design tokens — see DESIGN.md ("The Appointment Ledger").
+  Six named colors, two text roles + a utility face, small ticket-stub radii.
+*/
+@theme {
+  --font-sans:
+    'Manrope Variable', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display:
+    'Bricolage Grotesque Variable', 'Manrope Variable', ui-sans-serif,
+    system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Named palette */
+  --color-paper: #f4f6fb;
+  --color-ink: #1b2a41;
+  --color-line: #dde3ef;
+  --color-slate: #5b6b84;
+  --color-seal: #c8422e;
+  --color-verde: #1f7a54;
+
+  /* Semantic roles */
+  --color-background: var(--color-paper);
+  --color-foreground: var(--color-ink);
+  --color-card: #ffffff;
+  --color-card-foreground: var(--color-ink);
+  --color-popover: #ffffff;
+  --color-popover-foreground: var(--color-ink);
+  --color-primary: var(--color-seal);
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #e8edf6;
+  --color-secondary-foreground: var(--color-ink);
+  --color-muted: #eef1f8;
+  --color-muted-foreground: var(--color-slate);
+  --color-accent: #e8edf6;
+  --color-accent-foreground: var(--color-ink);
+  --color-destructive: var(--color-seal);
+  --color-destructive-foreground: #ffffff;
+  --color-success: var(--color-verde);
+  --color-success-foreground: #ffffff;
+  --color-border: var(--color-line);
+  --color-input: var(--color-line);
+  --color-ring: #d67b68;
+  --color-brass: #a06a12;
+
+  /* Ticket-stub radii */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.625rem;
+  --radius-xl: 0.875rem;
+  --radius-2xl: 1.25rem;
+
+  /* Elevation */
+  --shadow-card: 0 1px 2px rgb(27 42 65 / 0.05), 0 4px 12px rgb(27 42 65 / 0.05);
+  --shadow-raised:
+    0 2px 4px rgb(27 42 65 / 0.06), 0 12px 28px rgb(27 42 65 / 0.1);
+  --shadow-ticket:
+    0 1px 2px rgb(27 42 65 / 0.12), 0 6px 16px rgb(27 42 65 / 0.14);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  ::selection {
+    background: rgb(200 66 46 / 0.18);
+  }
+
+  :focus-visible {
+    outline-color: var(--color-ring);
+  }
+}
+
+@layer utilities {
+  /* Ticket-stub notch: cuts a semicircular hole out of the left edge,
+     the signature element of the booking flow (see DESIGN.md). */
+  .ticket-notch {
+    --notch: 10px;
+    -webkit-mask:
+      radial-gradient(circle at 0 50%, transparent var(--notch), #000 calc(var(--notch) + 1px)) top left,
+      linear-gradient(#000, #000) top right;
+    -webkit-mask-size: calc(50% + var(--notch)) 100%, calc(50% - var(--notch)) 100%;
+    -webkit-mask-position: left top, right top;
+    -webkit-mask-repeat: no-repeat, no-repeat;
+    mask:
+      radial-gradient(circle at 0 50%, transparent var(--notch), #000 calc(var(--notch) + 1px)) top left,
+      linear-gradient(#000, #000) top right;
+    mask-size: calc(50% + var(--notch)) 100%, calc(50% - var(--notch)) 100%;
+    mask-position: left top, right top;
+    mask-repeat: no-repeat, no-repeat;
+  }
+
+  .ticket-perf {
+    background-image: radial-gradient(
+      circle at 50% 50%,
+      var(--color-paper) 1.5px,
+      transparent 2px
+    );
+    background-size: 6px 6px;
+    background-position: center;
+  }
+
+  .ledger-rule {
+    background-image: repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 23px,
+      var(--color-line) 23px,
+      var(--color-line) 24px
+    );
+  }
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,66 @@
+- generic [ref=f29e2]:
+  - generic [ref=f29e3]:
+    - complementary [ref=f29e4]:
+      - generic [ref=f29e5]:
+        - link "BookFlow" [ref=f29e6] [cursor=pointer]:
+          - /url: /admin/businesses
+        - navigation [ref=f29e11]:
+          - link "Businesses" [ref=f29e12] [cursor=pointer]:
+            - /url: /admin/businesses
+        - paragraph [ref=f29e16]: Appointments, made personal
+    - generic [ref=f29e17]:
+      - banner [ref=f29e18]:
+        - heading "Platform" [level=1] [ref=f29e19]
+        - button "BA BookFlow Admin admin@bookflow.app" [ref=f29e20]:
+          - generic [ref=f29e21]: BA
+          - generic [ref=f29e23]:
+            - generic [ref=f29e24]: BookFlow Admin
+            - generic [ref=f29e25]: admin@bookflow.app
+      - main [ref=f29e26]:
+        - generic [ref=f29e27]:
+          - generic [ref=f29e28]:
+            - generic [ref=f29e29]:
+              - heading "Businesses" [level=1] [ref=f29e30]
+              - paragraph [ref=f29e31]: Everything running on BookFlow.
+            - textbox "Search businesses…" [ref=f29e36]
+          - generic [ref=f29e37]:
+            - generic [ref=f29e39]:
+              - paragraph [ref=f29e40]: Businesses
+              - paragraph [ref=f29e41]: "1"
+            - generic [ref=f29e43]:
+              - paragraph [ref=f29e44]: Active
+              - paragraph [ref=f29e45]: "1"
+            - generic [ref=f29e47]:
+              - paragraph [ref=f29e48]: Bookings this month
+              - paragraph [ref=f29e49]: "7"
+            - generic [ref=f29e51]:
+              - paragraph [ref=f29e52]: Platform revenue
+              - paragraph [ref=f29e53]: $70
+          - table [ref=f29e57]:
+            - rowgroup [ref=f29e58]:
+              - row [ref=f29e59]:
+                - columnheader "Business" [ref=f29e60]
+                - columnheader "Owner" [ref=f29e61]
+                - columnheader "Page" [ref=f29e62]
+                - columnheader "Plan" [ref=f29e63]
+                - columnheader "Status" [ref=f29e64]
+                - columnheader "Appointments" [ref=f29e65]
+            - rowgroup [ref=f29e66]:
+              - row [ref=f29e67]:
+                - cell [ref=f29e68]:
+                  - paragraph [ref=f29e69]: Lumière Barbers
+                  - paragraph [ref=f29e70]: demo@lumiere.test
+                - cell "Maya Reyes" [ref=f29e71]
+                - cell "/booking/lumiere" [ref=f29e72]
+                - cell [ref=f29e74]:
+                  - combobox [ref=f29e75]:
+                    - generic: Free
+                - cell "ACTIVE" [ref=f29e78]
+                - cell "7" [ref=f29e81]
+          - generic [ref=f29e83]:
+            - generic [ref=f29e84]: "Change a business's subscription status from its row via the dropdowns, or use these bulk actions:"
+            - generic [ref=f29e87]:
+              - button "Activate all" [ref=f29e88]
+              - button "Disable all" [ref=f29e89]
+  - region "Notifications alt+T"
+  - button "Open Tanstack query devtools" [ref=f29e140] [cursor=pointer]

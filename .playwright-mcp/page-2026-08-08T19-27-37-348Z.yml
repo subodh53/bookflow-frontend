@@ -1,0 +1,41 @@
+- generic [ref=f24e2]:
+  - generic [ref=f24e258]:
+    - complementary [ref=f24e259]:
+      - generic [ref=f24e260]:
+        - link "BookFlow" [ref=f24e261] [cursor=pointer]:
+          - /url: /dashboard/today
+        - navigation [ref=f24e266]:
+          - link "Today" [ref=f24e267] [cursor=pointer]:
+            - /url: /dashboard/today
+          - link "Calendar" [ref=f24e273] [cursor=pointer]:
+            - /url: /dashboard/calendar
+          - link "Appointments" [ref=f24e276] [cursor=pointer]:
+            - /url: /dashboard/appointments
+          - link "Customers" [ref=f24e282] [cursor=pointer]:
+            - /url: /dashboard/customers
+          - link "Services" [ref=f24e288] [cursor=pointer]:
+            - /url: /dashboard/services
+          - link "Availability" [ref=f24e295] [cursor=pointer]:
+            - /url: /dashboard/availability
+          - link "Analytics" [ref=f24e299] [cursor=pointer]:
+            - /url: /dashboard/analytics
+          - link "Settings" [ref=f24e302] [cursor=pointer]:
+            - /url: /dashboard/settings
+        - paragraph [ref=f24e307]: Appointments, made personal
+    - generic [ref=f24e308]:
+      - banner [ref=f24e309]:
+        - heading "Lumière Barbers" [level=1] [ref=f24e310]
+        - button "MR Maya Reyes demo@lumiere.test" [ref=f24e311]:
+          - generic [ref=f24e312]: MR
+          - generic [ref=f24e314]:
+            - generic [ref=f24e315]: Maya Reyes
+            - generic [ref=f24e316]: demo@lumiere.test
+      - main [ref=f24e317]:
+        - generic [ref=f24e319]:
+          - generic [ref=f24e320]:
+            - paragraph [ref=f24e321]: Today's ledger
+            - heading "Sunday, August 9" [level=1] [ref=f24e322]
+          - link "View appointments" [ref=f24e323] [cursor=pointer]:
+            - /url: /dashboard/appointments
+  - region "Notifications alt+T"
+  - button "Open Tanstack query devtools" [ref=f24e200] [cursor=pointer]

@@ -1,0 +1,126 @@
+- generic:
+  - generic:
+    - generic:
+      - complementary:
+        - generic:
+          - link:
+            - /url: /dashboard/today
+            - generic: BookFlow
+          - navigation:
+            - link:
+              - /url: /dashboard/today
+              - text: Today
+            - link:
+              - /url: /dashboard/calendar
+              - text: Calendar
+            - link:
+              - /url: /dashboard/appointments
+              - text: Appointments
+            - link:
+              - /url: /dashboard/customers
+              - text: Customers
+            - link:
+              - /url: /dashboard/services
+              - text: Services
+            - link:
+              - /url: /dashboard/availability
+              - text: Availability
+            - link:
+              - /url: /dashboard/analytics
+              - text: Analytics
+            - link:
+              - /url: /dashboard/settings
+              - text: Settings
+          - generic:
+            - paragraph: Appointments, made personal
+      - generic:
+        - banner:
+          - heading [level=1]: Lumière Barbers
+          - button [expanded]:
+            - generic: MR
+            - generic:
+              - generic: Maya Reyes
+              - generic: demo@lumiere.test
+        - main:
+          - generic:
+            - generic:
+              - generic:
+                - paragraph: Today's ledger
+                - heading [level=1]: Sunday, August 9
+              - link:
+                - /url: /dashboard/appointments
+                - text: View appointments
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - paragraph: Appointments today
+                    - paragraph: "2"
+                    - paragraph: 0 completed
+              - generic:
+                - generic:
+                  - generic:
+                    - paragraph: Revenue today
+                    - paragraph: $0
+                    - paragraph: Paid so far
+              - generic:
+                - generic:
+                  - generic:
+                    - paragraph: Revenue this week
+                    - paragraph: $70
+                    - paragraph: Last 7 days
+              - generic:
+                - generic:
+                  - generic:
+                    - paragraph: Customers
+                    - paragraph: "4"
+                    - paragraph: 4 upcoming
+            - generic:
+              - generic:
+                - generic: Up next
+                - link:
+                  - /url: /dashboard/calendar
+                  - text: Calendar
+              - generic:
+                - generic:
+                  - link:
+                    - /url: /dashboard/appointments?appointment=apt_today_1
+                    - generic:
+                      - generic: 5:01 PM
+                      - generic:
+                        - paragraph: Jordan Ellis
+                        - paragraph: Signature Cut
+                    - generic: CONFIRMED
+                  - link:
+                    - /url: /dashboard/appointments?appointment=apt_today_2
+                    - generic:
+                      - generic: 7:01 PM
+                      - generic:
+                        - paragraph: Marcus Webb
+                        - paragraph: Beard Sculpt
+                    - generic: CONFIRMED
+                  - link:
+                    - /url: /dashboard/appointments?appointment=apt_tomorrow
+                    - generic:
+                      - generic: 1:00 PM
+                      - generic:
+                        - paragraph: Priya Nair
+                        - paragraph: Cut + Beard Combo
+                    - generic: CONFIRMED
+                  - link:
+                    - /url: /dashboard/appointments?appointment=apt_7648dd3780f8
+                    - generic:
+                      - generic: 9:00 AM
+                      - generic:
+                        - paragraph: Jane Doe
+                        - paragraph: Signature Cut
+                    - generic: CONFIRMED
+    - region "Notifications alt+T"
+    - generic:
+      - button
+  - menu "MR Maya Reyes demo@lumiere.test" [active] [ref=f24e249]:
+    - generic [ref=f24e250]:
+      - generic [ref=f24e251]: Maya Reyes
+      - generic [ref=f24e252]: demo@lumiere.test
+    - separator [ref=f24e253]
+    - menuitem "Sign out" [ref=f24e254]

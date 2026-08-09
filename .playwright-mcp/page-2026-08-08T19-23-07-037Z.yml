@@ -1,0 +1,161 @@
+- generic [ref=f13e2]:
+  - generic [ref=f13e3]:
+    - complementary [ref=f13e4]:
+      - generic [ref=f13e5]:
+        - link "BookFlow" [ref=f13e6] [cursor=pointer]:
+          - /url: /dashboard/today
+        - navigation [ref=f13e11]:
+          - link "Today" [ref=f13e12] [cursor=pointer]:
+            - /url: /dashboard/today
+          - link "Calendar" [ref=f13e18] [cursor=pointer]:
+            - /url: /dashboard/calendar
+          - link "Appointments" [ref=f13e21] [cursor=pointer]:
+            - /url: /dashboard/appointments
+          - link "Customers" [ref=f13e27] [cursor=pointer]:
+            - /url: /dashboard/customers
+          - link "Services" [ref=f13e33] [cursor=pointer]:
+            - /url: /dashboard/services
+          - link "Availability" [ref=f13e40] [cursor=pointer]:
+            - /url: /dashboard/availability
+          - link "Analytics" [ref=f13e44] [cursor=pointer]:
+            - /url: /dashboard/analytics
+          - link "Settings" [ref=f13e47] [cursor=pointer]:
+            - /url: /dashboard/settings
+        - paragraph [ref=f13e52]: Appointments, made personal
+    - generic [ref=f13e53]:
+      - banner [ref=f13e54]:
+        - heading "Lumière Barbers" [level=1] [ref=f13e55]
+        - button "MR Maya Reyes demo@lumiere.test" [ref=f13e56]:
+          - generic [ref=f13e57]: MR
+          - generic [ref=f13e59]:
+            - generic [ref=f13e60]: Maya Reyes
+            - generic [ref=f13e61]: demo@lumiere.test
+      - main [ref=f13e62]:
+        - generic [ref=f13e63]:
+          - generic [ref=f13e64]:
+            - generic [ref=f13e65]:
+              - heading "Appointments" [level=1] [ref=f13e66]
+              - paragraph [ref=f13e67]: 7 total
+            - generic [ref=f13e68]:
+              - textbox "Search name or email…" [ref=f13e73]
+              - combobox [ref=f13e74]:
+                - generic: All statuses
+          - table [ref=f13e80]:
+            - rowgroup [ref=f13e81]:
+              - row [ref=f13e82]:
+                - columnheader "When" [ref=f13e83]
+                - columnheader "Customer" [ref=f13e84]
+                - columnheader "Service" [ref=f13e85]
+                - columnheader "Status" [ref=f13e86]
+                - columnheader "Payment" [ref=f13e87]
+                - columnheader "Actions" [ref=f13e88]
+            - rowgroup [ref=f13e89]:
+              - row [ref=f13e90]:
+                - cell [ref=f13e91]:
+                  - paragraph [ref=f13e92]: Thu, Aug 6
+                  - paragraph [ref=f13e93]: 11:00 AM–12:15 PM
+                - cell [ref=f13e94]:
+                  - paragraph [ref=f13e95]: Marcus Webb
+                  - paragraph [ref=f13e96]: marcus.webb@example.com
+                - cell [ref=f13e97]:
+                  - paragraph [ref=f13e98]: Cut + Beard Combo
+                  - paragraph [ref=f13e99]: $60
+                - cell "No show" [ref=f13e100]
+                - cell "PENDING" [ref=f13e102]
+                - cell [ref=f13e104]
+              - row [ref=f13e105]:
+                - cell [ref=f13e106]:
+                  - paragraph [ref=f13e107]: Thu, Aug 6
+                  - paragraph [ref=f13e108]: 2:00 PM–2:45 PM
+                - cell [ref=f13e109]:
+                  - paragraph [ref=f13e110]: Jordan Ellis
+                  - paragraph [ref=f13e111]: jordan.ellis@example.com
+                - cell [ref=f13e112]:
+                  - paragraph [ref=f13e113]: Signature Cut
+                  - paragraph [ref=f13e114]: $40
+                - cell "Completed" [ref=f13e115]
+                - cell "PAID" [ref=f13e117]
+                - cell [ref=f13e119]
+              - row [ref=f13e120]:
+                - cell [ref=f13e121]:
+                  - paragraph [ref=f13e122]: Fri, Aug 7
+                  - paragraph [ref=f13e123]: 10:30 AM–11:00 AM
+                - cell [ref=f13e124]:
+                  - paragraph [ref=f13e125]: Priya Nair
+                  - paragraph [ref=f13e126]: priya.nair@example.com
+                - cell [ref=f13e127]:
+                  - paragraph [ref=f13e128]: Skin Fade
+                  - paragraph [ref=f13e129]: $30
+                - cell "Completed" [ref=f13e130]
+                - cell "PAID" [ref=f13e132]
+                - cell [ref=f13e134]
+              - row [ref=f13e135]:
+                - cell [ref=f13e136]:
+                  - paragraph [ref=f13e137]: Sat, Aug 8
+                  - paragraph [ref=f13e138]: 5:01 PM–5:46 PM
+                - cell [ref=f13e139]:
+                  - paragraph [ref=f13e140]: Jordan Ellis
+                  - paragraph [ref=f13e141]: jordan.ellis@example.com
+                - cell [ref=f13e142]:
+                  - paragraph [ref=f13e143]: Signature Cut
+                  - paragraph [ref=f13e144]: $40
+                - cell "Confirmed" [ref=f13e145]
+                - cell "PENDING" [ref=f13e147]
+                - cell [ref=f13e149]:
+                  - generic [ref=f13e150]:
+                    - button "Complete" [ref=f13e151]
+                    - button "No-show" [ref=f13e152]
+                    - button "Cancel" [ref=f13e153]
+              - row [ref=f13e154]:
+                - cell [ref=f13e155]:
+                  - paragraph [ref=f13e156]: Sat, Aug 8
+                  - paragraph [ref=f13e157]: 7:01 PM–7:31 PM
+                - cell [ref=f13e158]:
+                  - paragraph [ref=f13e159]: Marcus Webb
+                  - paragraph [ref=f13e160]: marcus.webb@example.com
+                - cell [ref=f13e161]:
+                  - paragraph [ref=f13e162]: Beard Sculpt
+                  - paragraph [ref=f13e163]: $25
+                - cell "Confirmed" [ref=f13e164]
+                - cell "PENDING" [ref=f13e166]
+                - cell [ref=f13e168]:
+                  - generic [ref=f13e169]:
+                    - button "Complete" [ref=f13e170]
+                    - button "No-show" [ref=f13e171]
+                    - button "Cancel" [ref=f13e172]
+              - row [ref=f13e173]:
+                - cell [ref=f13e174]:
+                  - paragraph [ref=f13e175]: Sun, Aug 9
+                  - paragraph [ref=f13e176]: 1:00 PM–2:15 PM
+                - cell [ref=f13e177]:
+                  - paragraph [ref=f13e178]: Priya Nair
+                  - paragraph [ref=f13e179]: priya.nair@example.com
+                - cell [ref=f13e180]:
+                  - paragraph [ref=f13e181]: Cut + Beard Combo
+                  - paragraph [ref=f13e182]: $60
+                - cell "Confirmed" [ref=f13e183]
+                - cell "PENDING" [ref=f13e185]
+                - cell [ref=f13e187]:
+                  - generic [ref=f13e188]:
+                    - button "Complete" [ref=f13e189]
+                    - button "No-show" [ref=f13e190]
+                    - button "Cancel" [ref=f13e191]
+              - row [ref=f13e192]:
+                - cell [ref=f13e193]:
+                  - paragraph [ref=f13e194]: Mon, Aug 10
+                  - paragraph [ref=f13e195]: 9:00 AM–9:45 AM
+                - cell [ref=f13e196]:
+                  - paragraph [ref=f13e197]: Jane Doe
+                  - paragraph [ref=f13e198]: jane@example.com
+                - cell [ref=f13e199]:
+                  - paragraph [ref=f13e200]: Signature Cut
+                  - paragraph [ref=f13e201]: $40
+                - cell "Confirmed" [ref=f13e202]
+                - cell "PENDING" [ref=f13e204]
+                - cell [ref=f13e206]:
+                  - generic [ref=f13e207]:
+                    - button "Complete" [ref=f13e208]
+                    - button "No-show" [ref=f13e209]
+                    - button "Cancel" [ref=f13e210]
+  - region "Notifications alt+T"
+  - button "Open Tanstack query devtools" [ref=f13e261] [cursor=pointer]

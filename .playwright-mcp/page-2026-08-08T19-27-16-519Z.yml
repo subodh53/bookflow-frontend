@@ -1,0 +1,196 @@
+- generic [ref=f23e119]:
+  - generic [ref=f23e120]:
+    - complementary [ref=f23e121]:
+      - generic [ref=f23e122]:
+        - link "BookFlow" [ref=f23e123] [cursor=pointer]:
+          - /url: /dashboard/today
+        - navigation [ref=f23e128]:
+          - link "Today" [ref=f23e129] [cursor=pointer]:
+            - /url: /dashboard/today
+          - link "Calendar" [ref=f23e135] [cursor=pointer]:
+            - /url: /dashboard/calendar
+          - link "Appointments" [ref=f23e138] [cursor=pointer]:
+            - /url: /dashboard/appointments
+          - link "Customers" [ref=f23e144] [cursor=pointer]:
+            - /url: /dashboard/customers
+          - link "Services" [ref=f23e150] [cursor=pointer]:
+            - /url: /dashboard/services
+          - link "Availability" [ref=f23e157] [cursor=pointer]:
+            - /url: /dashboard/availability
+          - link "Analytics" [ref=f23e161] [cursor=pointer]:
+            - /url: /dashboard/analytics
+          - link "Settings" [ref=f23e164] [cursor=pointer]:
+            - /url: /dashboard/settings
+        - paragraph [ref=f23e169]: Appointments, made personal
+    - generic [ref=f23e170]:
+      - banner [ref=f23e171]:
+        - heading "Lumière Barbers" [level=1] [ref=f23e172]
+        - button "MR Maya Reyes demo@lumiere.test" [ref=f23e173]:
+          - generic [ref=f23e174]: MR
+          - generic [ref=f23e176]:
+            - generic [ref=f23e177]: Maya Reyes
+            - generic [ref=f23e178]: demo@lumiere.test
+      - main [ref=f23e1]:
+        - generic [ref=f23e2]:
+          - generic [ref=f23e3]:
+            - heading "Settings" [level=1] [ref=f23e4]
+            - paragraph [ref=f23e5]: Your business, your booking rules, your page.
+          - generic [ref=f23e7]:
+            - generic [ref=f23e8]:
+              - paragraph [ref=f23e9]: Your booking page
+              - paragraph [ref=f23e10]: /booking/lumiere
+            - generic [ref=f23e11]:
+              - button "Copy link" [ref=f23e12]
+              - link "Open" [ref=f23e13] [cursor=pointer]:
+                - /url: /booking/lumiere
+          - generic [ref=f23e14]:
+            - generic [ref=f23e15]:
+              - generic [ref=f23e16]: Business details
+              - paragraph [ref=f23e17]: Shown on your public booking page.
+            - generic [ref=f23e19]:
+              - generic [ref=f23e20]:
+                - generic [ref=f23e21]:
+                  - generic [ref=f23e22]: Business name
+                  - textbox "Business name" [ref=f23e23]: Lumière Barbers
+                - generic [ref=f23e24]:
+                  - generic [ref=f23e25]: Your name
+                  - textbox "Your name" [ref=f23e26]: Maya Reyes
+              - generic [ref=f23e27]:
+                - generic [ref=f23e28]:
+                  - generic [ref=f23e29]: Email
+                  - textbox "Email" [ref=f23e30]: demo@lumiere.test
+                - generic [ref=f23e31]:
+                  - generic [ref=f23e32]: Phone
+                  - textbox "Phone" [ref=f23e33]: +1 (212) 555-0142
+              - generic [ref=f23e34]:
+                - generic [ref=f23e35]: Address
+                - textbox "Address" [ref=f23e36]:
+                  - /placeholder: Where do clients find you?
+                  - text: 41 Hudson Street, New York, NY
+              - generic [ref=f23e37]:
+                - generic [ref=f23e38]: Tagline
+                - textbox "Tagline" [ref=f23e39]:
+                  - /placeholder: Precision cuts, honest prices
+                  - text: A sharp cut, on your time.
+              - generic [ref=f23e40]:
+                - generic [ref=f23e41]: Description
+                - textbox "Description" [ref=f23e42]:
+                  - /placeholder: A sentence or two about your business
+                  - text: Neighborhood barber studio. Walk in relaxed, walk out sharp.
+              - generic [ref=f23e43]:
+                - generic [ref=f23e44]: Timezone
+                - combobox "Timezone" [ref=f23e45]:
+                  - option "Pacific/Honolulu"
+                  - option "America/Anchorage"
+                  - option "America/Los_Angeles"
+                  - option "America/Denver"
+                  - option "America/Chicago"
+                  - option "America/New_York" [selected]
+                  - option "America/Toronto"
+                  - option "America/Sao_Paulo"
+                  - option "Atlantic/Azores"
+                  - option "Europe/London"
+                  - option "Europe/Paris"
+                  - option "Europe/Berlin"
+                  - option "Europe/Madrid"
+                  - option "Europe/Rome"
+                  - option "Europe/Amsterdam"
+                  - option "Europe/Zurich"
+                  - option "Europe/Stockholm"
+                  - option "Europe/Warsaw"
+                  - option "Europe/Istanbul"
+                  - option "Europe/Moscow"
+                  - option "Asia/Dubai"
+                  - option "Asia/Karachi"
+                  - option "Asia/Kolkata"
+                  - option "Asia/Dhaka"
+                  - option "Asia/Bangkok"
+                  - option "Asia/Singapore"
+                  - option "Asia/Hong_Kong"
+                  - option "Asia/Shanghai"
+                  - option "Asia/Tokyo"
+                  - option "Asia/Seoul"
+                  - option "Australia/Sydney"
+                  - option "Pacific/Auckland"
+                - paragraph [ref=f23e46]: All times are shown in this zone.
+              - button "Save details" [ref=f23e47]
+          - generic [ref=f23e48]:
+            - generic [ref=f23e49]:
+              - generic [ref=f23e50]: Booking rules
+              - paragraph [ref=f23e51]: How slots are created and when clients can book.
+            - generic [ref=f23e53]:
+              - generic [ref=f23e54]:
+                - generic [ref=f23e55]:
+                  - generic [ref=f23e56]: Slot interval (min)
+                  - spinbutton "Slot interval (min)" [ref=f23e57]: "30"
+                - generic [ref=f23e58]:
+                  - generic [ref=f23e59]: Minimum notice (min)
+                  - spinbutton "Minimum notice (min)" [ref=f23e60]: "60"
+                - generic [ref=f23e61]:
+                  - generic [ref=f23e62]: Book up to (days)
+                  - spinbutton "Book up to (days)" [ref=f23e63]: "60"
+                - generic [ref=f23e64]:
+                  - generic [ref=f23e65]: Default buffer (min)
+                  - spinbutton "Default buffer (min)" [ref=f23e66]: "0"
+              - generic [ref=f23e67]:
+                - generic [ref=f23e68]:
+                  - text: Require payment to book
+                  - paragraph [ref=f23e69]: Clients confirm with a card at checkout before the slot is held.
+                - switch "Require payment to book" [ref=f23e70] [cursor=pointer]
+                - checkbox
+              - button "Save booking rules" [ref=f23e71]
+          - generic [ref=f23e72]:
+            - generic [ref=f23e73]:
+              - generic [ref=f23e74]: Notifications
+              - paragraph [ref=f23e75]: Choose how you want to hear about activity. Changes save instantly.
+            - generic [ref=f23e77]:
+              - generic [ref=f23e78]:
+                - paragraph [ref=f23e80]: booking confirmed
+                - generic [ref=f23e81]:
+                  - generic [ref=f23e82] [cursor=pointer]:
+                    - checkbox "Email" [checked] [ref=f23e83]
+                    - text: Email
+                  - generic [ref=f23e84] [cursor=pointer]:
+                    - checkbox "Whatsapp" [checked] [ref=f23e85]
+                    - text: Whatsapp
+              - generic [ref=f23e86]:
+                - paragraph [ref=f23e88]: booking cancelled
+                - generic [ref=f23e89]:
+                  - generic [ref=f23e90] [cursor=pointer]:
+                    - checkbox "Email" [checked] [ref=f23e91]
+                    - text: Email
+                  - generic [ref=f23e92] [cursor=pointer]:
+                    - checkbox "Whatsapp" [checked] [ref=f23e93]
+                    - text: Whatsapp
+              - generic [ref=f23e94]:
+                - paragraph [ref=f23e96]: booking rescheduled
+                - generic [ref=f23e97]:
+                  - generic [ref=f23e98] [cursor=pointer]:
+                    - checkbox "Email" [checked] [ref=f23e99]
+                    - text: Email
+                  - generic [ref=f23e100] [cursor=pointer]:
+                    - checkbox "Whatsapp" [ref=f23e101]
+                    - text: Whatsapp
+              - generic [ref=f23e102]:
+                - paragraph [ref=f23e104]: reminder
+                - generic [ref=f23e105]:
+                  - generic [ref=f23e106] [cursor=pointer]:
+                    - checkbox "Email" [checked] [ref=f23e107]
+                    - text: Email
+                  - generic [ref=f23e108] [cursor=pointer]:
+                    - checkbox "Whatsapp" [checked] [ref=f23e109]
+                    - text: Whatsapp
+              - generic [ref=f23e110]:
+                - paragraph [ref=f23e112]: business alert
+                - generic [ref=f23e113]:
+                  - generic [ref=f23e114] [cursor=pointer]:
+                    - checkbox "Email" [checked] [ref=f23e115]
+                    - text: Email
+                  - generic [ref=f23e116] [cursor=pointer]:
+                    - checkbox "Whatsapp" [ref=f23e117]
+                    - text: Whatsapp
+  - region "Notifications alt+T":
+    - list:
+      - listitem [ref=f23e290]:
+        - generic [ref=f23e294]: Booking settings saved.
+  - button "Open Tanstack query devtools" [ref=f23e235] [cursor=pointer]

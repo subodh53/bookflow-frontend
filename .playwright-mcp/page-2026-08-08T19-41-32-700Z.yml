@@ -1,0 +1,65 @@
+- generic [ref=f31e2]:
+  - generic [ref=f31e3]:
+    - complementary [ref=f31e4]:
+      - generic [ref=f31e5]:
+        - link "BookFlow" [ref=f31e6] [cursor=pointer]:
+          - /url: /dashboard/today
+        - navigation [ref=f31e11]:
+          - link "Today" [ref=f31e12] [cursor=pointer]:
+            - /url: /dashboard/today
+          - link "Calendar" [ref=f31e18] [cursor=pointer]:
+            - /url: /dashboard/calendar
+          - link "Appointments" [ref=f31e21] [cursor=pointer]:
+            - /url: /dashboard/appointments
+          - link "Customers" [ref=f31e27] [cursor=pointer]:
+            - /url: /dashboard/customers
+          - link "Services" [ref=f31e33] [cursor=pointer]:
+            - /url: /dashboard/services
+          - link "Availability" [ref=f31e40] [cursor=pointer]:
+            - /url: /dashboard/availability
+          - link "Analytics" [ref=f31e44] [cursor=pointer]:
+            - /url: /dashboard/analytics
+          - link "Settings" [ref=f31e47] [cursor=pointer]:
+            - /url: /dashboard/settings
+        - paragraph [ref=f31e52]: Appointments, made personal
+    - generic [ref=f31e53]:
+      - banner [ref=f31e54]:
+        - heading "Kindred & Co Studio" [level=1] [ref=f31e55]
+        - button "AC Alice Chen alice@kindred.test" [ref=f31e56]:
+          - generic [ref=f31e57]: AC
+          - generic [ref=f31e59]:
+            - generic [ref=f31e60]: Alice Chen
+            - generic [ref=f31e61]: alice@kindred.test
+      - main [ref=f31e62]:
+        - generic [ref=f31e63]:
+          - generic [ref=f31e64]:
+            - generic [ref=f31e65]:
+              - paragraph [ref=f31e66]: Today's ledger
+              - heading "Sunday, August 9" [level=1] [ref=f31e67]
+            - link "View appointments" [ref=f31e68] [cursor=pointer]:
+              - /url: /dashboard/appointments
+          - generic [ref=f31e69]:
+            - generic [ref=f31e72]:
+              - paragraph [ref=f31e73]: Appointments today
+              - paragraph [ref=f31e74]: "0"
+              - paragraph [ref=f31e75]: 0 completed
+            - generic [ref=f31e83]:
+              - paragraph [ref=f31e84]: Revenue today
+              - paragraph [ref=f31e85]: $0
+              - paragraph [ref=f31e86]: Paid so far
+            - generic [ref=f31e93]:
+              - paragraph [ref=f31e94]: Revenue this week
+              - paragraph [ref=f31e95]: $0
+              - paragraph [ref=f31e96]: Last 7 days
+            - generic [ref=f31e103]:
+              - paragraph [ref=f31e104]: Customers
+              - paragraph [ref=f31e105]: "0"
+              - paragraph [ref=f31e106]: 0 upcoming
+          - generic [ref=f31e112]:
+            - generic [ref=f31e113]:
+              - generic [ref=f31e114]: Up next
+              - link "Calendar" [ref=f31e119] [cursor=pointer]:
+                - /url: /dashboard/calendar
+            - paragraph [ref=f31e121]: No upcoming appointments. Your clients can book via your page.
+  - region "Notifications alt+T"
+  - button "Open Tanstack query devtools" [ref=f31e172] [cursor=pointer]

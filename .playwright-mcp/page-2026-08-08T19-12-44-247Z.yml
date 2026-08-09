@@ -1,0 +1,43 @@
+- generic [ref=f2e2]:
+  - generic [ref=f2e3]:
+    - complementary [ref=f2e4]:
+      - link "BookFlow home" [ref=f2e7] [cursor=pointer]:
+        - /url: /login
+        - generic [ref=f2e8]: BookFlow
+      - generic [ref=f2e12]:
+        - paragraph [ref=f2e13]: Appointment booking, made personal
+        - heading "Every appointment is a small promise. BookFlow keeps it." [level=2] [ref=f2e14]
+        - generic [ref=f2e16]:
+          - generic [ref=f2e17]: No-overlap scheduling
+          - generic [ref=f2e18]: Your page, your brand
+          - generic [ref=f2e19]: Reminders handled
+      - paragraph [ref=f2e20]: "Demo business: Lumière Barbers · booking page at /booking/lumiere"
+    - main [ref=f2e21]:
+      - generic [ref=f2e23]:
+        - paragraph [ref=f2e24]: Sign in
+        - heading "Welcome back" [level=1] [ref=f2e25]
+        - paragraph [ref=f2e26]: Open the ledger and get to the day.
+        - generic [ref=f2e27]:
+          - generic [ref=f2e28]:
+            - generic [ref=f2e29]:
+              - generic [ref=f2e30]: Email
+              - textbox "Email" [ref=f2e31]:
+                - /placeholder: you@example.com
+                - text: demo@lumiere.test
+            - generic [ref=f2e32]:
+              - generic [ref=f2e33]: Password
+              - textbox "Password" [active] [ref=f2e34]:
+                - /placeholder: ••••••••
+                - text: demo1234
+            - generic [ref=f2e35]:
+              - link "Forgot password?" [ref=f2e36] [cursor=pointer]:
+                - /url: /forgot-password
+              - button "Sign in" [ref=f2e37]
+          - alert [ref=f2e38]:
+            - generic [ref=f2e39]: Demo account — demo@lumiere.test / password demo1234
+        - paragraph [ref=f2e41]:
+          - text: New to BookFlow?
+          - link "Create your page" [ref=f2e42] [cursor=pointer]:
+            - /url: /register
+  - region "Notifications alt+T"
+  - button "Open Tanstack query devtools" [ref=f2e93] [cursor=pointer]
